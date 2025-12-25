@@ -1,0 +1,21 @@
+============================================================
+KAUTILYA MANDALA SIMULATION - FINAL REPORT
+============================================================
+
+1. SYSTEM STABILITY ANALYSIS
+   Power Inequality (Gini): -0.534
+   Average Trust: 0.187
+   Alliance Network Density: 0.000
+
+2. STRATEGY DISTRIBUTION (Final Step)
+   Danda: 11 states
+   Bhed: 1 states
+
+3. VIJIGISHU PERFORMANCE
+   Final Power: -21.879
+   Allies: 0
+   Preferred Strategy: Danda
+   Dharma Weight: 0.22
+   Artha Weight: 0.78
+
+4. NETWORK ANALYSIS

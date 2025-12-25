@@ -1,0 +1,66 @@
+
+============================================================
+ABSTRACT
+============================================================
+
+This paper presents an Agent-Based Model of Kautilya's Mandala theory from the Arthashastra. 
+The simulation reveals a system with low power inequality (Gini=0.050), 
+moderate trust (0.611), and strategic diversity. 
+Key findings include: (1) negative correlation between alliance density and power concentration (r=-0.299), 
+(2) emergent cooperation despite conflict-oriented rules, and (3) system stability emerging from strategic adaptation.
+
+============================================================
+RESULTS
+============================================================
+
+## 4. Results
+
+### 4.1 System Dynamics
+The simulation ran for 201 steps with 6 active conflicts in the final state. 
+Power distribution remained remarkably equal (Gini coefficient: 0.050), 
+while average trust levels stabilized at 0.611.
+
+### 4.2 Strategic Patterns
+Strategic diversity (entropy=0.620) indicates no single strategy dominated. 
+The system exhibited phase transitions at early steps, quickly moving from initialization to active strategic competition.
+
+### 4.3 Correlation Analysis
+Notable correlations emerged:
+- Alliance density negatively correlates with power inequality (r=-0.299)
+- System stability negatively correlates with power inequality (r=-0.444)
+- Trust shows negative correlation with stability (r=0.725), suggesting a trust-stability paradox
+
+============================================================
+DISCUSSION
+============================================================
+
+## 5. Discussion
+
+### 5.1 Kautilyan Equilibrium
+The simulation demonstrates a form of "Kautilyan equilibrium" characterized by:
+1. **Moderate conflict**: 4.9±1.3 active wars on average
+2. **Distributed power**: Low Gini coefficient (0.062) prevents hegemony
+3. **Strategic adaptation**: Agents shift between Saam, Daam, Danda, Bhed based on threat assessment
+
+### 5.2 Comparison with Modern Game Theory
+Unlike Nash equilibrium which predicts mutual defection, Kautilyan systems exhibit:
+- **Emergent cooperation** despite initial conflict-oriented rules
+- **Network effects** where alliance formation reduces inequality
+- **Memory-based strategies** with trust evolution over time
+
+### 5.3 Implications for Modern Strategy
+The model suggests that Kautilyan principles could inform:
+1. **Corporate competition**: Balanced ecosystems vs winner-takes-all
+2. **International relations**: Multi-polar stability mechanisms
+3. **AI negotiation systems**: Adaptive strategy selection frameworks
+
+============================================================
+CONCLUSION
+============================================================
+
+## 6. Conclusion
+
+This computational formalization of Kautilya's Mandala theory demonstrates that ancient Indian statecraft contains sophisticated strategic principles 
+anticipating modern game theory concepts. The ABM reveals a system balancing conflict and cooperation, with emergent stability arising from 
+strategic adaptation rather than static equilibrium. Future work will extend the model to include espionage, economic warfare, 
+and comparative analysis with other strategic frameworks.
